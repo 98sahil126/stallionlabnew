@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stallion Laboratories</title>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <!-- AOS CSS -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <!-- White logo for transparent navbar -->
+                <img src="images/logo white.png" alt="Stallion Logo" class="logo-white">
+                <!-- Colored logo for white background navbar -->
+                <img src="images/logo blue.png" alt="Stallion Logo" class="logo-color">
+            </div>
+            
+            <div class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#about" class="nav-link">About Us</a></li>
+                <li><a href="#capabilities" class="nav-link">Capabilities</a></li>
+                <li><a href="#investors" class="nav-link">Investor Relations</a></li>
+                <li><a href="#partner" class="nav-link">Partner With Us</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <!-- Background with overlay -->
+        <div class="hero-background">
+            <!-- Slow motion video -->
+            <video autoplay muted loop playsinline id="heroVideo">
+                <source src="images/0_Pharmaceutical_Manufacturing_Medicine_Production_1920x1080.mp4" type="video/mp4">
+            </video>
+        </div>
+        
+        <div class="hero-overlay"></div>
+        
+        <!-- Floating elements -->
+        <div class="floating-element float-1"></div>
+        <div class="floating-element float-2"></div>
+
+        <div class="hero-content">
+            <!-- <div class="hero-badge">
+                <span class="badge-dot"></span>
+                <span>Global CDMO Excellence</span>
+            </div> -->
+            
+            <h1 class="hero-title">
+                <div class="line"><span >Trusted CDMO Solutions</span></div>
+                <div class="line"><span>for <span class="gradient-text">Global Innovators</span></span></div>
+            </h1>
+            
+            <p class="hero-subtitle">
+                From viscous molecules to aqueous injectables — Stallion Laboratories delivers reliable, 
+                technology-driven CDMO & CMO services across vials, cartridges, PFS, lyophilized products, 
+                and IV bags. Our US facility supports stability Zones I–IV so you can reach multiple markets 
+                from a single site.
+            </p>
+            
+            <div class="hero-cta">
+                <a href="#contact" class="btn btn-primary">Start Your Project</a>
+                <a href="#capabilities" class="btn btn-secondary">Explore Capabilities</a>
+            </div>
+        </div>
+
+        <!-- <div class="scroll-indicator">
+            <div class="scroll-line"></div>
+            <div class="scroll-text">Scroll</div>
+        </div> -->
+    </section>
+
+
+
+
+<!-- second section -->
+
+
+
+    <section data-aos="fade-up" class="trust-section">
+        <!-- Background Logo -->
+        <div class="background-logo">
+            <!-- <img src="images/logo blue.png" alt=""> -->
+        </div>
+
+        <div class="content-wrapper">
+            <!-- Header -->
+            <div class="section-header">
+                <!-- <h3 class="header-subtitle">No flashy headlines</h3> -->
+                <h2 class="header-title">
+                    <div class="title-line-1">What Sets Stallion Apart</div>
+                    <!-- <div class="title-line-2">to make you look good</div> -->
+                </h2>
+            </div>
+
+            <!-- Features Grid -->
+            <div class="features-grid">
+                <!-- Feature 1: All Stability Zones -->
+                <div class="feature-card">
+                    <div class="icon-wrapper">
+                        <img src="images/location.svg" alt="">
+                    </div>
+                    <h3 class="feature-title">All Stability Zones I–IV</h3>
+                    <p class="feature-description">One site, global registration readiness</p>
+                </div>
+
+                <!-- Feature 2: Viscous to Aqueous -->
+                <div class="feature-card">
+                    <div class="icon-wrapper">
+                        <img src="images/beaker.svg" alt="">
+                    </div>
+                    <h3 class="feature-title">Viscous to Aqueous</h3>
+                    <p class="feature-description">Formulation expertise across viscosities</p>
+                </div>
+
+                <!-- Feature 3: Multi-Format Fill-Finish -->
+                <div class="feature-card">
+                    <div class="icon-wrapper">
+                        <img src="images/layer.svg" alt="">
+                    </div>
+                    <h3 class="feature-title">Multi-Format Fill-Finish</h3>
+                    <p class="feature-description">Vials, Cartridges, PFS, Lyophilized, IV Bags</p>
+                </div>
+
+                <!-- Feature 4: Clinical to Commercial -->
+                <div class="feature-card">
+                    <div class="icon-wrapper">
+                        <img src="images/verification.svg   " alt="">
+                    </div>
+                    <h3 class="feature-title">Clinical to Commercial</h3>
+                    <p class="feature-description">Seamless scale-up & regulatory-ready documentation</p>
+                </div>
+
+                <!-- Feature 5: 503B Services -->
+                <div class="feature-card">
+                    <div class="icon-wrapper">
+                        <img src="images/health-insurance.svg" alt="">
+                    </div>
+                    <h3 class="feature-title">503B Services</h3>
+                    <p class="feature-description">Reliable outsourced sterile products for healthcare providers</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+
+
+
+
+    <!-- our edge -->
+
+
+     <section class="cdmo-edge-main-section">
+        <div class="cdmo-edge-wrapper-container">
+            <div class="cdmo-edge-header-block">
+                <div class="cdmo-edge-top-label">Why Choose Us</div>
+                <h2 class="cdmo-edge-main-heading">Our Edge</h2>
+                <p class="cdmo-edge-sub-heading">Delivering excellence through innovation, technology, and partnership</p>
+            </div>
+
+            <div class="cdmo-edge-cards-wrapper">
+                <!-- Card 1: Our Capabilities -->
+                <div class="cdmo-edge-feature-card">
+                    <div class="cdmo-edge-image-container">
+                        <img src="images/service5.jpeg" alt="Advanced Laboratory Capabilities">
+                        <div class="cdmo-edge-img-overlay"></div>
+                    </div>
+                    <div class="cdmo-edge-text-content">
+                        <div class="cdmo-edge-decor-circle cdmo-edge-decor-one"></div>
+                        <div class="cdmo-edge-card-number">01</div>
+                        <h3 class="cdmo-edge-feature-title">Our Capabilities</h3>
+                        <p class="cdmo-edge-feature-description">
+                            End-to-end pharmaceutical development and manufacturing expertise spanning from early-stage formulation to large-scale commercial production, backed by decades of specialized knowledge.
+                        </p>
+                        <a href="#capabilities" class="cdmo-edge-cta-button">
+                            Explore Our Capabilities
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card 2: Facility & Tech -->
+                <div class="cdmo-edge-feature-card">
+                    <div class="cdmo-edge-image-container">
+                        <img src="images/facility tech.jpg" alt="State-of-the-art Manufacturing Facility">
+                        <div class="cdmo-edge-img-overlay"></div>
+                    </div>
+                    <div class="cdmo-edge-text-content">
+                        <div class="cdmo-edge-decor-circle cdmo-edge-decor-two"></div>
+                        <div class="cdmo-edge-card-number">02</div>
+                        <h3 class="cdmo-edge-feature-title">Facility & Tech</h3>
+                        <p class="cdmo-edge-feature-description">
+                            World-class GMP-compliant facilities equipped with cutting-edge technology and automation systems, ensuring the highest standards of quality, efficiency, and regulatory compliance.
+                        </p>
+                        <a href="#facility" class="cdmo-edge-cta-button">
+                            Tour Our Facilities
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card 3: Partner With Us -->
+                <div class="cdmo-edge-feature-card">
+                    <div class="cdmo-edge-image-container">
+                        <img src="images/partner.jpg" alt="Strategic Partnership">
+                        <div class="cdmo-edge-img-overlay"></div>
+                    </div>
+                    <div class="cdmo-edge-text-content">
+                        <div class="cdmo-edge-decor-circle cdmo-edge-decor-one"></div>
+                        <div class="cdmo-edge-card-number">03</div>
+                        <h3 class="cdmo-edge-feature-title">Partner With Us</h3>
+                        <p class="cdmo-edge-feature-description">
+                            Join forces with a trusted CDMO partner committed to accelerating your product's journey to market through collaborative innovation and seamless execution.
+                        </p>
+                        <a href="#contact" class="cdmo-edge-cta-button">
+                            Start Your Partnership
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    
+
+
+
+
+
+
+
+   
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+
+
+
+
+  
+
+
+
+
+
+
+  <!-- cta -->
+
+   <section class="cdmo-cta-main-wrapper">
+        <div class="cdmo-cta-bg-image">
+            <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=1920&h=1080&fit=crop" alt="Laboratory Background">
+        </div>
+        
+        <div class="cdmo-cta-animated-bg">
+            <div class="cdmo-cta-circle-element cdmo-cta-circle-one"></div>
+            <div class="cdmo-cta-circle-element cdmo-cta-circle-two"></div>
+        </div>
+
+        <div class="cdmo-cta-decorative-dots">
+            <div class="cdmo-cta-dot"></div>
+            <div class="cdmo-cta-dot"></div>
+            <div class="cdmo-cta-dot"></div>
+            <div class="cdmo-cta-dot"></div>
+        </div>
+
+        <div class="cdmo-cta-content-box">
+            <span class="cdmo-cta-subtitle-label">Get Started Today</span>
+            
+            <h2 class="cdmo-cta-main-title">
+                <span class="cdmo-cta-title-word">Ready</span> 
+                <span class="cdmo-cta-title-word">to</span> 
+                <span class="cdmo-cta-title-word">talk?</span>
+            </h2>
+            
+            <p class="cdmo-cta-description-text">
+                Let's schedule a technical call to discuss your pharmaceutical development needs and explore how we can accelerate your journey to market.
+            </p>
+
+            <div class="cdmo-cta-button-wrapper">
+                <a href="#contact" class="cdmo-cta-primary-btn">
+                    <span class="cdmo-cta-btn-text">Contact Us</span>
+                    <div class="cdmo-cta-btn-icon-wrapper">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+ <!-- footer -->
+
+<!-- footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo-section">
+                <div class="logo-placeholder">
+                    <img src="images/logo blue.png" alt="Stallion Laboratories">
+                </div>
+                <p class="footer-description">
+                    Trusted CDMO Solutions — From viscous injectables to aqueous formulations, across every stability zone. 
+                </p>
+                <a href="#" class="social-icon">
+                    <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+            </div>
+
+            <nav class="footer-nav">
+                <div class="nav-title">Quick Links</div>
+                <a href="#">ABOUT US</a>
+                <a href="#">CAPABILITIES</a>
+                <a href="#">PARTNER WITH US</a>
+                <a href="#">INVESTOR RELATIONS</a>
+                <a href="#">CONTACT US</a>
+            </nav>
+
+            <div class="footer-contact">
+                <div class="contact-title">Get In Touch</div>
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fa-solid fa-envelope"></i>
+                    </div>
+                    <a href="mailto:info@stallionlaboratories.com">info@stallionlaboratories.com</a>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fa-solid fa-phone"></i>
+                    </div>
+                    <a href="tel:+18134356014">+1 (813) 435-6014</a>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fa-solid fa-location-dot"></i>
+                    </div>
+                    <span>15261 Telcom Dr, Brooksville, FL 34604</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="footer-bottom-left">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms and Conditions</a>
+            </div>
+            <div class="copyright">
+                © Copyright Stallion Laboratories
+            </div>
+        </div>
+    </footer>
+
+
+
+
+
+
+    <script src="script.js"></script>
+    <!-- AOS JS -->
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 1000, // animation duration in ms
+    once: false, // animation happens only once
+    easing: 'ease-in-out', // optional
+  });
+</script>
+
+</body>
+</html>

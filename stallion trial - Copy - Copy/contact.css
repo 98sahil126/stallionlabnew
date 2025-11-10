@@ -1,0 +1,164 @@
+ .brittany-contact-wrapper {
+            max-width: 1200px;
+            margin: 150px auto;
+            width: 100%;
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+        }
+
+        .brittany-contact-left {
+            /* background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%); */
+            background: linear-gradient(135deg, #d92129 0%, #7c4e8d 50%, #1e3460 100%); 
+            color: white;
+            padding: 60px 40px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .brittany-contact-left h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+
+        .brittany-contact-details {
+            margin-top: 40px;
+        }
+
+        .brittany-contact-detail-item {
+            margin-bottom: 30px;
+        }
+
+        .brittany-contact-detail-label {
+            font-size: 0.9rem;
+            opacity: 0.8;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .brittany-contact-detail-value {
+            font-size: 1.1rem;
+            font-weight: 500;
+        }
+
+        .brittany-contact-detail-value a {
+            color: white;
+            text-decoration: none;
+            transition: opacity 0.3s;
+        }
+
+        .brittany-contact-detail-value a:hover {
+            opacity: 0.8;
+        }
+
+        .brittany-contact-tagline {
+            margin-top: 40px;
+            font-size: 1rem;
+            line-height: 1.6;
+            opacity: 0.9;
+        }
+
+        .brittany-contact-right {
+            padding: 60px 50px;
+        }
+
+        .brittany-contact-right h3 {
+            font-size: 2rem;
+            color: #1e3c72;
+            margin-bottom: 30px;
+            font-weight: 700;
+        }
+
+        .brittany-form-field {
+            margin-bottom: 25px;
+        }
+
+        .brittany-form-row-dual {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .brittany-form-field label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #333;
+            font-size: 0.95rem;
+        }
+
+        .brittany-form-field input,
+        .brittany-form-field textarea {
+            width: 100%;
+            padding: 14px 16px;
+            border: 2px solid #e0e0e0;
+            border-radius: 10px;
+            font-size: 1rem;
+            transition: all 0.3s;
+            font-family: inherit;
+        }
+
+        .brittany-form-field input:focus,
+        .brittany-form-field textarea:focus {
+            outline: none;
+            border-color: #667eea;
+            box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+        }
+
+        .brittany-form-field textarea {
+            resize: vertical;
+            min-height: 140px;
+        }
+
+        .brittany-submit-button {
+            /* background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); */
+            background: linear-gradient(135deg, #f8030f 0%, #1040a8 100%);
+            color: white;
+            border: none;
+            padding: 16px 50px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: transform 0.3s, box-shadow 0.3s;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-top: 10px;
+        }
+
+        .brittany-submit-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(102, 126, 234, 0.4);
+        }
+
+        .brittany-submit-button:active {
+            transform: translateY(0);
+        }
+
+        @media (max-width: 968px) {
+            .brittany-contact-wrapper {
+                grid-template-columns: 1fr;
+            }
+
+            .brittany-contact-left {
+                padding: 40px 30px;
+            }
+
+            .brittany-contact-right {
+                padding: 40px 30px;
+            }
+
+            .brittany-contact-left h2 {
+                font-size: 2rem;
+            }
+
+            .brittany-form-row-dual {
+                grid-template-columns: 1fr;
+            }
+        }

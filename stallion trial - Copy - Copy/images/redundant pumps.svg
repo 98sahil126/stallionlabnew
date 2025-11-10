@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 143.41 122.42">
+  <defs>
+    <style>
+      .cls-1 {
+        stroke: #253771;
+      }
+
+      .cls-1, .cls-2 {
+        fill: none;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 4px;
+      }
+
+      .cls-2 {
+        stroke: #eb1d47;
+      }
+    </style>
+  </defs>
+  <polyline class="cls-2" points="23.81 2 36.28 2 36.28 58.1"/>
+  <polyline class="cls-2" points="64.33 2 51.86 2 51.86 86.14 26.93 86.14 20.7 79.91 20.7 39.4 26.93 33.16 36.28 33.16"/>
+  <polyline class="cls-2" points="20.7 48.75 2 48.75 2 39.4"/>
+  <polyline class="cls-2" points="20.7 67.44 2 67.44 2 76.79"/>
+  <polyline class="cls-1" points="57.26 51.86 63.5 51.86 72.85 42.51"/>
+  <polyline class="cls-1" points="57.26 64.33 63.5 64.33 72.85 73.68"/>
+  <rect class="cls-1" x="72.85" y="30.05" width="68.56" height="56.1" rx="2" ry="2"/>
+  <polygon class="cls-1" points="85.31 30.05 85.31 20.7 91.55 14.47 128.94 14.47 128.94 30.05 85.31 30.05"/>
+  <line class="cls-1" x1="91.55" y1="45.63" x2="119.59" y2="45.63"/>
+  <line class="cls-1" x1="91.55" y1="58.1" x2="119.59" y2="58.1"/>
+  <line class="cls-1" x1="91.55" y1="70.56" x2="119.59" y2="70.56"/>
+  <path class="cls-1" d="M82.2,95.49v24.93h34.28v-6.23c0-3.44-2.79-6.23-6.23-6.23h-15.58v-12.47"/>
+</svg>

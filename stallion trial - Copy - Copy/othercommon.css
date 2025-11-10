@@ -1,0 +1,198 @@
+ .cover-section-main {
+            position: relative;
+            height: 500px;
+            background: linear-gradient(135deg, #1a5f8f 0%, #2d4b8e 50%, #4a2d6f 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .cover-title-wrap {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            color: white;
+            padding: 0 20px;
+        }
+
+        .cover-title-wrap h1 {
+            font-size: 5rem;
+            font-weight: 700;
+            line-height: 1.2;
+            margin-top: 100px;
+        }
+
+        @media (max-width: 768px) {
+            .cover-section-main {
+                height: 400px;
+            }
+
+            .cover-title-wrap h1 {
+                font-size: 3rem;
+            }
+        }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        /* about tem members */
+
+        /* ===== Leadership Carousel Section ===== */
+
+.leadership-section {
+  text-align: center;
+  padding: 60px 20px;
+  background: #fff;
+  color: #002244;
+  position: relative;
+  overflow: hidden;
+}
+
+.leadership-header {
+  margin-bottom: 40px;
+}
+
+.leadership-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+
+.leadership-subtitle {
+  max-width: 600px;
+  margin: 10px auto;
+  color: #555;
+}
+
+.leadership-carousel-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.leadership-carousel {
+  display: flex;
+  gap: 30px;
+  transition: transform 0.6s ease;
+}
+
+.leadership-card {
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  min-width: 300px;
+  padding: 20px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.leadership-card:hover {
+  transform: translateY(-5px);
+}
+
+.leadership-img {
+  width: 100%;
+  border-radius: 20px 20px 0 0;
+}
+
+.leadership-name {
+  font-size: 1.3rem;
+  margin: 10px 0 5px;
+}
+
+.leadership-role {
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.leadership-btn {
+  background: #ff294f;
+  border: none;
+  color: white;
+  border-radius: 30px;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.leadership-btn:hover {
+  background: #e31e40;
+}
+
+/* Arrows */
+.leadership-nav-btn {
+  position: absolute;
+  background: #ff294f;
+  color: #fff;
+  border: none;
+  font-size: 24px;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  cursor: pointer;
+  top: 50%;
+  transform: translateY(-50%);
+  transition: 0.3s;
+  z-index: 10;
+}
+
+.leadership-nav-btn:hover {
+  background: #e31e40;
+}
+
+.leadership-prev {
+  left: 20px;
+}
+
+.leadership-next {
+  right: 20px;
+}
+
+/* Modal Popup */
+.leadership-modal {
+  display: none;
+  position: fixed;
+  z-index: 9999;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.6);
+}
+
+.leadership-modal-content {
+  background: #fff;
+  margin: 10% auto;
+  padding: 30px;
+  border-radius: 15px;
+  width: 80%;
+  max-width: 500px;
+  text-align: center;
+  position: relative;
+}
+
+.leadership-close {
+  position: absolute;
+  right: 15px;
+  top: 10px;
+  font-size: 28px;
+  cursor: pointer;
+  color: #555;
+}
+
+.leadership-close:hover {
+  color: #ff294f;
+}

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120.62 106.04">
+  <defs>
+    <style>
+      .cls-1, .cls-2 {
+        stroke: #253771;
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4 {
+        fill: none;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 4px;
+      }
+
+      .cls-1, .cls-3 {
+        fill-rule: evenodd;
+      }
+
+      .cls-3, .cls-4 {
+        stroke: #eb1d47;
+      }
+    </style>
+  </defs>
+  <polyline class="cls-1" points="85.82 93.11 118.62 93.11 118.62 104.04 2 104.04 2 93.11 34.8 93.11"/>
+  <line class="cls-2" x1="42.09" y1="93.11" x2="56.67" y2="93.11"/>
+  <line class="cls-2" x1="63.96" y1="93.11" x2="78.53" y2="93.11"/>
+  <line class="cls-2" x1="7.47" y1="87.64" x2="7.47" y2="29.33"/>
+  <line class="cls-2" x1="113.16" y1="87.64" x2="113.16" y2="29.33"/>
+  <polygon class="cls-1" points="118.62 29.33 2 29.33 2 18.4 118.62 18.4 118.62 29.33 118.62 29.33"/>
+  <polyline class="cls-3" points="38.44 12.93 38.44 2 82.18 2 82.18 12.93"/>
+  <polyline class="cls-3" points="16.58 12.93 16.58 2 27.51 2 27.51 12.93"/>
+  <polyline class="cls-3" points="104.04 12.93 104.04 2 93.11 2 93.11 12.93"/>
+  <line class="cls-4" x1="16.58" y1="43.91" x2="27.51" y2="43.91"/>
+  <line class="cls-4" x1="22.04" y1="49.38" x2="22.04" y2="38.44"/>
+  <line class="cls-4" x1="93.11" y1="43.91" x2="104.04" y2="43.91"/>
+</svg>
